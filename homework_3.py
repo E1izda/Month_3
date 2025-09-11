@@ -1,5 +1,5 @@
 import flet as ft
-from datetime import datetime  # Импортируем для получения текущего времени
+from datetime import datetime 
 
 def main(page: ft.Page):
     page.title = 'Моё первое приложение!'
